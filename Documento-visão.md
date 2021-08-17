@@ -1,6 +1,6 @@
 # Oldcare - Cuidando com amor
 
-## Histórico de revisão
+## 1 - Histórico de revisão
 
 <table>
     <thead>
