@@ -1,23 +1,5 @@
 # Oldcare - Cuidando com amor
 
-# Sumário
-
-[Histórico de revisão](#historico-revisao)
- 1. [Objetivo do documento](#objetivo-documento)
-    <br>1.1. [Objetivos](#objetivos)
-    <br>1.2. [Abrangência do projeto](#abrangencia-projeto)
-    <br>1.3. [Justificativa](#justificativa)
-    <br>1.4. [Definições, acrônimos e abreviaturas](#def-acro-abre)
-2. [Descrição dos problemas](#descricao-problemas)
-3. [Partes envolvidas](#partes-envolvidas)
-4. [Descrição da solução proposta](#desc-solucao-prop)
-    <br>4.1 [Avaliação de concorrentes](#avaliacao-concorrentes)
-5. [Forma de monetização](#forma-monetizacao)
-6. [Restrições do projeto](#restricoes-projeto)
-7. [Visão geral do sistema, modelo conceitual e protótipos](#visao-geral-sistema-modelo-prototipo)
-    <br>7.1 [Regras de negócio](#regras-negocio)
-
-<br>
 <div id='historico-revisao'></div>
 
 ## Histórico de revisão
