@@ -1,6 +1,26 @@
 # Oldcare - Cuidando com amor
 
-## 1 - Histórico de revisão
+# Sumário
+
+[Histórico de revisão](#historico-revisao)
+ 1. [Objetivo do documento](#objetivo-documento)
+    <br>1.1. [Objetivos](#objetivos)
+    <br>1.2. [Abrangência do projeto](#abrangencia-projeto)
+    <br>1.3. [Justificativa](#justificativa)
+    <br>1.4. [Definições, acrônimos e abreviaturas](#def-acro-abre)
+2. [Descrição dos problemas](#descricao-problemas)
+3. [Partes envolvidas](#partes-envolvidas)
+4. [Descrição da solução proposta](#desc-solucao-prop)
+    <br>4.1 [Avaliação de concorrentes](#avaliacao-concorrentes)
+5. [Forma de monetização](#forma-monetizacao)
+6. [Restrições do projeto](#restricoes-projeto)
+7. [Visão geral do sistema, modelo conceitual e protótipos](#visao-geral-sistema-modelo-prototipo)
+    <br>7.1 [Regras de negócio](#regras-negocio)
+
+<br>
+<div id='historico-revisao'></div>
+
+## Histórico de revisão
 
 <table>
     <thead>
@@ -33,225 +53,303 @@
     </tbody>
 </table>
 
+<br>
+<div id='objetivo-documento'></div>
+
+# 1 - Objetivo do documento
+Este documento visão foi desenvolvido para registrar especificações, regras e planos com relação ao projeto. Composto por regras de negócio, análise recursos, usuários e outros tópicos. O documento é repleto de termos técnicos, suas definições podem ser encontradas no item [***1.4 - Definições, acrônimos e abreviações***](#def-acro-abre).
+
+<div id='objetivos'></div>
+
+## 1.1 - Objetivos
+O Oldcare está sendo desenvolvido como ferramenta de apoio aos colaboradores da instuição. Envolvendo setor administrativo, tesouraria e enfermagem (registro de informações sobre os internos e suas particularidades).  Seu objetivo é agilizar e organizar de forma acessível as informações, recursos e informações públicas.
+
+<div id='abrangencia-projeto'></div>
+
+## 1.2 - Abrangência do projeto
+O Oldcare é um projeto de software sob medida, voltado para uma instituição especifica (Lar dos velhinhos - Guaratinguetá/SP) e sem o objetivo de adaptação para outra instituição no futuro.
+
+O projeto isa atender as necessidades relacionadas ao controle de internos para moradores de uma casa de repouso, funcionários, administradores e sociedade envolvida.
+
+O Sistema terá como usuários principais os assistentes sociais, familiares e responsáveis.
+
+Os principais produtos do desenvolvimento do projeto são: Controle de informações dos internos e responsáveis de forma segura e de fácil acesso; Controle e disponibilidade de vagas disponíveis no lar de repouso. Controle e agenda de dietas conforme morbidades e patologias; Controle de medicação.
+
+<div id='justificativa'></div>
+
+## 1.3 - Justificativa
+No gerenciamento de uma casa de repouso, alguns processos rotineiros podem ser bastante difíceis de gerenciar com o aumento de moradores e morbidades apresentadas. A administração também é afetada. As informações são constantemente atualizadas e sendo assim, os processos manuais exigem maior disponibilidade de tempo e atenção além de estarem mais sujeitos a erros ou mesmo perda de dados.  
+
+O projeto visa facilitar o gerenciamento e controle de alguns processos rotineiros, facilitando o dia-a-dia e dando suporte para melhoria na qualidade de vida dos moradores.
+
+Além de tornar mais ágil o processo de acesso a informação dentro do ambiente, o projeto Oldcare facilita a disponibilidade de informações exigidas pelo poder público, enquanto atende as normas legais de proteção de dados (LGPD).
+
+<div id='def-acro-abre'></div>
+
+## 1.4 - Definições, acrônimos e abreviações
+**COREN** - Conselho Regional de Enfermagem;
+
+**LGPD** - Lei geral de proteção de dados;
+
+**MVC** - Modelo, visão e controlador;
+
+**OldCare** - Nome do projeto;
+
+**ServerSide** - Operações por parte do servidor.
+
+<br>
+<div id='descricao-problemas'></div>
+
 # 2 - Descrição dos problemas
 
+## Problemas
+
+<details><summary>1 - Ausência de controle das informações da entidade</summary>
+    <p>
+        <table>
+            <tbody>
+                <tr>
+                    <th style="width: 25%;">
+                        Problema
+                    </th>
+                    <td>
+                        Ausência de controle das informações da entidade 
+                    </td>
+                </tr>
+                <tr>
+                    <th style="width: 25%;">
+                        Afeta
+                    </th>
+                    <td>
+                        Entidade/Diretoria/Funcionários
+                    </td>
+                </tr>
+                <tr>
+                    <th style="width: 25%;">
+                        Impacto
+                    </th>
+                    <td>
+                        Dificuldade em atender as exigências da LGPD pela ausência de segmentação no controle de acesso.
+                    </td>
+                </tr>
+                <tr>
+                    <th style="width: 25%;">
+                        Solução
+                    </th>
+                    <td>
+                        Virtualização dos dados e restrição de acesso às informações através de do sistema via autenticação e autorização dos usuários.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </p>
+</details>
+
+</br>
+
+<details><summary>2 - Registro e armazenamento inadequados</summary>
+    <p>
+        <table>
+            <tbody>
+                <tr>
+                    <th style="width: 25%;">
+                        Problema
+                    </th>
+                    <td>
+                        Registro e armazenamento inadequados
+                    </td>
+                </tr>
+                <tr>
+                    <th style="width: 25%;">
+                        Afeta
+                    </th>
+                    <td>
+                        Entidade/Diretoria/Funcionários
+                    </td>
+                </tr>
+                <tr>
+                    <th style="width: 25%;">
+                        Impacto
+                    </th>
+                    <td>
+                        Dificuldade no resgate e atualização das informações.
+                    </td>
+                </tr>
+                <tr>
+                    <th style="width: 25%;">
+                        Solução
+                    </th>
+                    <td>
+                        Organizar e entregar os dados de forma otimizada por meio de um sistema de gerenciamento.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </p>
+</details>
+
+</br>
+
+<details><summary>3 - Ausência de página institucional na internet para expor informações e documentos exigidos pelo poder público.</summary>
+    <p>
+        <table>
+            <tbody>
+                <tr>
+                    <th style="width: 25%;">
+                        Problema
+                    </th>
+                    <td>
+                        Ausência de página institucional na internet para expor informações e documentos exigidos pelo poder público. 
+                    </td>
+                </tr>
+                <tr>
+                    <th style="width: 25%;">
+                        Afeta
+                    </th>
+                    <td>
+                        Entidade/Diretoria/Poder público
+                    </td>
+                </tr>
+                <tr>
+                    <th style="width: 25%;">
+                        Impacto
+                    </th>
+                    <td>
+                        Suspensão de subsídios recebidos pela entidade. 
+                    </td>
+                </tr>
+                <tr>
+                    <th style="width: 25%;">
+                        Solução
+                    </th>
+                    <td>
+                        Cumprir as exigências do poder público na divulgação de informações e documentos através de página na internet.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </p>
+</details> 
+
+</br>
+
+<details><summary>4 - Deficiência na divulgação da entidade para a comunidade</summary>
+    <p>
+        <table>
+            <tbody>
+                <tr>
+                    <th style="width: 25%;">
+                        Problema
+                    </th>
+                    <td>
+                        Deficiência na divulgação da entidade para a comunidade
+                    </td>
+                </tr>
+                <tr>
+                    <th style="width: 25%;">
+                        Afeta
+                    </th>
+                    <td>
+                        Entidade
+                    </td>
+                </tr>
+                <tr>
+                    <th style="width: 25%;">
+                        Impacto
+                    </th>
+                    <td>
+                        Baixo engajamento da comunidade na colaboração com a entidade.
+                    </td>
+                </tr>
+                <tr>
+                    <th style="width: 25%;">
+                        Solução
+                    </th>
+                    <td>
+                        Divulgar as atividades realizadas com os internos de forma a conscientizar as pessoas a colaborar.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </p>
+</details>
+
+</br>
+
+<details><summary>5 - Falta de gerenciamento otimizado das informações internas</summary>
+    <p>
+        <table>
+            <tbody>
+                <tr>
+                    <th style="width: 25%;">
+                        Problema
+                    </th>
+                    <td>
+                        Falta de gerenciamento otimizado das informações internas 
+                    </td>
+                </tr>
+                <tr>
+                    <th style="width: 25%;">
+                        Afeta
+                    </th>
+                    <td>
+                        Entidade/Diretoria/Colaboradores
+                    </td>
+                </tr>
+                <tr>
+                    <th style="width: 25%;">
+                        Impacto
+                    </th>
+                    <td>
+                        Lentidão no processo de acesso à informação.
+                    </td>
+                </tr>
+                <tr>
+                    <th style="width: 25%;">
+                        Solução
+                    </th>
+                    <td>
+                        Gerenciar informações por meio de um sistema que integre todos os setores. 
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </p>
+</details>
+<br>
+
+<div id='partes-envolvidas'></div>
+
+<br>
+
+# 3 - Partes envolvidas
+
+## Departamentos
+
 <table>
-    <tbody>
+    <theader>
         <tr>
-            <th style="width: 25%;">
-                Problema
+            <th>
+                Cozinha
             </th>
-            <td>
-                Ausência de controle das informações da entidade 
-            </td>
+            <th>
+                Enfermaria
+            </th>
         </tr>
         <tr>
-            <th style="width: 25%;">
-                Afeta
+            <th>
+                Secretaria
             </th>
-            <td>
-                Entidade/Diretoria/Funcionários
-            </td>
-        </tr>
-        <tr>
-            <th style="width: 25%;">
-                Impacto
+            <th>
+                Tesouraria
             </th>
-            <td>
-                Dificuldade em atender as exigências da LGPD pela ausência de segmentação no controle de acesso.
-            </td>
         </tr>
-        <tr>
-            <th style="width: 25%;">
-                Solução
-            </th>
-            <td>
-                Virtualização dos dados e restrição de acesso às informações através de do sistema via autenticação e autorização dos usuários.
-            </td>
-        </tr>
-    </tbody>
+    </theader>
 </table>
 
-</br>
+<br>
 
---------------
-
-</br>
-
-<table>
-    <tbody>
-        <tr>
-            <th style="width: 25%;">
-                Problema
-            </th>
-            <td>
-                Registro e armazenamento inadequados 
-            </td>
-        </tr>
-        <tr>
-            <th style="width: 25%;">
-                Afeta
-            </th>
-            <td>
-                Entidade/Diretoria/Funcionários
-            </td>
-        </tr>
-        <tr>
-            <th style="width: 25%;">
-                Impacto
-            </th>
-            <td>
-                Dificuldade no resgate e atualização das informações.
-            </td>
-        </tr>
-        <tr>
-            <th style="width: 25%;">
-                Solução
-            </th>
-            <td>
-                Organizar e entregar os dados de forma otimizada por meio de um sistema de gerenciamento.
-            </td>
-        </tr>
-    </tbody>
-</table>
-
-</br>
-
---------------
-
-</br>
-
-<table>
-    <tbody>
-        <tr>
-            <th style="width: 25%;">
-                Problema
-            </th>
-            <td>
-                Ausência de página institucional na internet para expor informações e documentos exigidos pelo poder público. 
-            </td>
-        </tr>
-        <tr>
-            <th style="width: 25%;">
-                Afeta
-            </th>
-            <td>
-                Entidade/Diretoria/Poder público
-            </td>
-        </tr>
-        <tr>
-            <th style="width: 25%;">
-                Impacto
-            </th>
-            <td>
-                Suspensão de subsídios recebidos pela entidade. 
-            </td>
-        </tr>
-        <tr>
-            <th style="width: 25%;">
-                Solução
-            </th>
-            <td>
-                Cumprir as exigências do poder público na divulgação de informações e documentos através de página na internet.
-            </td>
-        </tr>
-    </tbody>
-</table>
-
-</br>
-
---------------
-
-</br>
-
-<table>
-    <tbody>
-        <tr>
-            <th style="width: 25%;">
-                Problema
-            </th>
-            <td>
-                Deficiência na divulgação da entidade para a comunidade
-            </td>
-        </tr>
-        <tr>
-            <th style="width: 25%;">
-                Afeta
-            </th>
-            <td>
-                Entidade
-            </td>
-        </tr>
-        <tr>
-            <th style="width: 25%;">
-                Impacto
-            </th>
-            <td>
-                Baixo engajamento da comunidade na colaboração com a entidade.
-            </td>
-        </tr>
-        <tr>
-            <th style="width: 25%;">
-                Solução
-            </th>
-            <td>
-                Divulgar as atividades realizadas com os internos de forma a conscientizar as pessoas a colaborar.
-            </td>
-        </tr>
-    </tbody>
-</table>
-
-</br>
-
---------------
-
-</br>
-
-<table>
-    <tbody>
-        <tr>
-            <th style="width: 25%;">
-                Problema
-            </th>
-            <td>
-                Falta de gerenciamento otimizado das informações internas 
-            </td>
-        </tr>
-        <tr>
-            <th style="width: 25%;">
-                Afeta
-            </th>
-            <td>
-                Entidade/Diretoria/Colaboradores
-            </td>
-        </tr>
-        <tr>
-            <th style="width: 25%;">
-                Impacto
-            </th>
-            <td>
-                Lentidão no processo de acesso à informação.
-            </td>
-        </tr>
-        <tr>
-            <th style="width: 25%;">
-                Solução
-            </th>
-            <td>
-                Gerenciar informações por meio de um sistema que integre todos os setores. 
-            </td>
-        </tr>
-    </tbody>
-</table>
-
-# Partes envolvidas
-
-## Resumo dos departamentos
-
-### Cozinha
-### Enfermaria
-### Secretaria
-### Tesouraria
+## Usuários
 
 <table>
     <thead>
@@ -313,6 +411,8 @@
     </tbody>
 </table>
 
+<div id='desc-solucao-prop'></div>
+
 # 4 - Descrição da solução proposta
 
 Será desenvolvido um sistema para o gerenciamento das informações e documentos da entidade. O sistema também oferecerá funcionalidade de cadastro, edição de dados dos internos, responsáveis e funcionários. Bem como registrar histórico de ocorrência dos internos, registro clínico, prescrição médica, medicação e emissão de relatórios necessários ao gerenciamento da entidade. 
@@ -321,30 +421,70 @@ Será desenvolvido um sistema para o gerenciamento das informações e documento
 
 O Sistema também deve conter uma página pública para divulgação de informações da entidade para os visitantes sem a necessidade de autenticação.
 
-# 4.1 - Avaliação de concorrentes
+<div id='avaliacao-concorrentes'></div>
+
+## 4.1 - Avaliação de concorrentes
 
 ...
+
+<br>
+<div id='forma-monetizacao'></div>
 
 # 5 - Forma de monetização
 
 O sistema é voltado para uma entidade social e em contexto filantrópico. Está sendo desenvolvido como trabalho de conclusão de curso por alunos da faculdade, não havendo formas de monetização.
 
+<br>
+<div id='restricoes-projeto'></div>
+
 # 6 - Restrições do Projeto
+
+## Restrições gerais
 
 * Atender as diretrizes da LGPD;
 * Prazo de desenvolvimento e conclusão até o final do 5º semestre;
 * Sistema Web
 
+<br>
+
+## Características do ambiente de produção (Servidor)
+**CPU:** Intel Core I3 5° geração ou superior;
+
+**Memória RAM:** 4 Gbs ou superior;
+
+**Armazenamento:** SSD 240 gbs+ ou HD 500 gbs+
+
+**Sistema Operacional:** Ubuntu 20.04 ou superior;
+
+<br>
+
+## Ferramentas de desenvolvimento
+**IDEs:** JetBrains Rider, Visual Studio 2019/2022 (Preview);
+
+**Banco de dados:** Microsoft Sql Server;
+
+**Criação/Edição de imagens:** PhotoShop;
+
+**Documentação, Gestão do projeto e Versionamento:** Github.
+
+
+<br>
+<div id='visao-geral-sistema-modelo-prototipo'>
+
 # 7 - Visão geral do sistema, Modelo Conceitual e protótipos
 
 Segue abaixo todas as regras de negócio e diagrama de casos de uso referentes ao sistema.
 
+<div id='regras-negocio'></div>
+
+## 7.1 - Regras de negócio
+
 <table>
     <thead>
-        <th style="width: 50%;">
+        <th style="width: 10%;">
             Código
         </th>
-        <th style="width: 50%;">
+        <th style="width: 10%;">
             Descrição
         </th>
     </thead>
@@ -362,7 +502,7 @@ Segue abaixo todas as regras de negócio e diagrama de casos de uso referentes a
                 RN002
             </td>
             <td>
-                Texto.
+                Enfermaria deve ter acesso restrito a informações sigilosas dos internos.
             </td>
         </tr>
         <tr>
@@ -370,7 +510,7 @@ Segue abaixo todas as regras de negócio e diagrama de casos de uso referentes a
                 RN003
             </td>
             <td>
-                Texto.
+                Cada interno deve estar alocado em um quarto específico.
             </td>
         </tr>
         <tr>
@@ -378,7 +518,7 @@ Segue abaixo todas as regras de negócio e diagrama de casos de uso referentes a
                 RN004
             </td>
             <td>
-                Texto.
+                O número de internos em um quarto não deve exceder a capacidade máxima descrita.
             </td>
         </tr>
         <tr>
@@ -386,16 +526,68 @@ Segue abaixo todas as regras de negócio e diagrama de casos de uso referentes a
                 RN005
             </td>
             <td>
-                Texto.
+                Quartos masculinos não devem conter internas femininas assim como o contrário também não deve ser possível.
             </td>
         </tr>
         <tr>
             <td>
-                RN003
+                RN006
             </td>
             <td>
-                Texto.
+                As anotações referêntes a um(a) interno(a) devem ter sua data e hora registrados sem necessidade de preenchimento manual.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                RN007
+            </td>
+            <td>
+                Registro de medicamentos de internos(as) devem conter  um anexo de prescrição médica. 
+            </td>
+        </tr>
+        <tr>
+            <td>
+                RN008
+            </td>
+            <td>
+                Cadastro de enfermeiros(as) devem conter o COREN.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                RN009
+            </td>
+            <td>
+                Registro de medicamentos de internos(as) deve conter o COREN do enfermeiro responsável.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                RN010
+            </td>
+            <td>
+                Todo registro de despesa deve estar associado a um anexo comprovante (recibo, nota fiscal, etc).
+            </td>
+        </tr>
+        <tr>
+            <td>
+                RN011
+            </td>
+            <td>
+                30% da renda líquida mensal do(a) interno(a) deve ser controlado separadamente para despesas específicas.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                RN012
+            </td>
+            <td>
+                No registro de despesa deve constar a origem do recurso.
             </td>
         </tr>
     </tbody>
 </table>
+
+# 8 - Diagrama de classes
+
+# 9 - Diagramas de caso de uso
