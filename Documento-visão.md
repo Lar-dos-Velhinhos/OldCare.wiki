@@ -20,18 +20,62 @@
         </th>
     </thead>
     <tbody>
-        <td>
-            10/08/2021
-        </td>
-        <td>
-            0.1
-        </td>
-        <td>
-            Criação do documento e preenchimento dos primeiros tópicos
-        </td>
-        <td>
-            Abiratan Lopes, Brewerton Santos, Gizele Bedaque, Juan Rodrigues
-        </td>
+        <tr>
+            <td>
+                10/08/2021
+            </td>
+            <td>
+                0.1
+            </td>
+            <td>
+                Criação do documento e preenchimento dos primeiros tópicos
+            </td>
+            <td>
+                Abiratan Lopes, Brewerton Santos, Gizele Bedaque, Juan Rodrigues
+            </td>
+        </tr>
+        <tr>
+            <td>
+                14/08/2021
+            </td>
+            <td>
+                0.2
+            </td>
+            <td>
+                Migração do documento visão e relatórios de reunião para o github. Criação de novas regras de negócio (2 à 12)
+            </td>
+            <td>
+                Abiratan Lopes, Brewerton Santos, Juan Rodrigues
+            </td>
+        </tr>
+        <tr>
+            <td>
+                17/08/2021
+            </td>
+            <td>
+                0.3
+            </td>
+            <td>
+                Desenvolvimento dos tópicos que estavam em branco (com exceção do item "4.1 - avaliação de concorrentes").
+            </td>
+            <td>
+                Abiratan Lopes, Brewerton Santos, Juan Rodrigues
+            </td>
+        </tr>
+        <tr>
+            <td>
+                21/08/2021
+            </td>
+            <td>
+                0.4
+            </td>
+            <td>
+                Criação do diagrama de classes e caso de uso de autenticação e cadastro de usuário; Adição de 2 novas regras de negócio (13, 14).
+            </td>
+            <td>
+                Abiratan Lopes, Brewerton Santos, Juan Rodrigues
+            </td>
+        </tr>
     </tbody>
 </table>
 
@@ -565,6 +609,22 @@ Segue abaixo todas as regras de negócio e diagrama de casos de uso referentes a
             </td>
             <td>
                 No registro de despesa deve constar a origem do recurso.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                RN013
+            </td>
+            <td>
+                Os itens de estado civil devem ser exibidos em ordem alfabética.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                RN014
+            </td>
+            <td>
+                Os itens de escolaridade devem ser exibidos em ordem de complexidade.
             </td>
         </tr>
     </tbody>
