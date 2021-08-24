@@ -632,4 +632,10 @@ Segue abaixo todas as regras de negócio e diagrama de casos de uso referentes a
 
 # 8 - Diagrama de classes
 
+<img src="https://i.imgur.com/emErDPa.png">
+
 # 9 - Diagramas de caso de uso
+
+## Autenticação
+
+<img src="https://i.imgur.com/ysVNBjE.png">
