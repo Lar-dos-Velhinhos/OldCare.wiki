@@ -54,4 +54,4 @@ Definir contextos, tópicos referentes e detalhes sobre as user stories seguindo
 
 `US4A4` - Como tesoureiro gostaria de ser capaz de consultar e imprimir o saldo dos 30% em um período referente a determinado interno;
 
-`US4A5` - - Como tesoureiro gostaria de ser capaz de emitir relatório de entradas e saídas segregadas por origem de recursos;
+`US4A5` - Como tesoureiro gostaria de ser capaz de emitir relatório de entradas e saídas segregadas por origem de recursos;
