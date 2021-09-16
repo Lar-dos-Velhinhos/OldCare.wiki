@@ -14,6 +14,6 @@
 
 --oldcare-light-gray: ![Untitled](https://user-images.githubusercontent.com/55927647/133527102-47b0cd85-b83a-4a4b-9f49-56326ad5d9b1.png) #81838C;
 
---oldcare-white ![Untitled](https://user-images.githubusercontent.com/55927647/133527134-0040b92a-0187-4ce9-b42c-46e2d3bd15d2.png): #F5F5F5;
+--oldcare-white: ![Untitled](https://user-images.githubusercontent.com/55927647/133527134-0040b92a-0187-4ce9-b42c-46e2d3bd15d2.png) #F5F5F5;
 
 ![Logo OldCare com infos](https://user-images.githubusercontent.com/55927647/133526190-563c86eb-0ef7-46c1-8d56-80977880b12a.jpg)
